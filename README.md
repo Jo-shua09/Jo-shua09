@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 👋 Hi, I’m Joshua Onyeka<br>- 👀 I’m interested in mobile application development<br>- 🌱 I’m into Front-end development <br>- 💞️ I’m looking to collaborate on any open source projects <br>- 📫 How to reach me:<br>-     Email: joshuaonyeka2020@gmail.com<br>-     Tel no: +234-906-3482-183<br>
+- 👋 Hi, I’m Joshua Onyeka<br>- 👀 I’m interested in mobile application development<br>- 🌱 I’m into Front-end development <br>- 💞️ I’m looking to collaborate on any open source projects <br>- 📫 How to reach me:<br>-     Email: joshuaonyeka2020@gmail.com<br>-     
 
 
 ## 🌐 Socials:
